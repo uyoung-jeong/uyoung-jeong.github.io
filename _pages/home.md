@@ -20,16 +20,14 @@ sidebar:
 * <i class="fas fa-file-pdf fa-fw"></i> CV: [Download](/assets/files/CV.pdf)
 
 ## Short Bio
-I will join Prof. Alexander Mathis group at EPFL as a postdoctoral researcher in December 2026.
+I am a postdoctoral researcher at Prof. Alexander Mathis group at EPFL.
 I held previous position as a postdoctoral researcher at UNIST Vision and Learning Lab (UVLL), UNIST. 
 I received Ph.D. from UNIST in 2025, under Prof. Kwang In Kim and Prof. Seungryul Baek.
 I received M.S. and B.S. degrees from UNIST.
 
 ## Research Interests
-Human-centric deep learning and computer vision tasks, including human/hand pose estimation, human/hand mesh reconstruction, and human/hand generation.
-
-Robotic vision tasks, including dexterous robot hand detection and pose estimation.
-
+Generalizable body modeling, including humans, animals, and robots.
+Specific computer vision tasks: pose estimation, mesh reconstruction, 3D reconstruction, and 3D generation.
 
 ## Publications
 <div style="display: flex; flex-wrap: wrap; gap: 1em; align-items: flex-start;">
@@ -73,6 +71,9 @@ BoIR: Box-Supervised Instance Representation for Multi-Person Pose Estimation
 </div>
 
 ## Professional Experiences
+- Postdoctoral researcher at Alexander Mathis Lab, EPFL (Prof. Alexander Mathis)
+  : Duration: 2026.12 ~
+  : Topic: animal 3D reconstruction
 - Postdoctoral researcher at UVL Lab, UNIST (Prof. Seungryul Baek)
   : Duration: 2025. 10 ~ 2026. 09
   : Topic: hand-object interaction generation, dexterous robot hand detection and pose estimation
